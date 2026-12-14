@@ -1,12 +1,12 @@
 # Log Begone (26.x port)
 
-> **Unofficial port to Minecraft 26.3 (Fabric).**
+> **Unofficial port to Minecraft 26.4 (Fabric).**
 > This is a modified version of [Log Begone](https://github.com/AzureDoom/Log-Begone) by **AzureDoom**
 > (itself a fork of *Shut Up Console* by Bravarly), ported by **Samouxx** in October 2026.
 > The original mod stopped at Minecraft 1.21.1 and its repository is archived.
 > Please report problems with this port [here](https://github.com/Samouxx/Log-Begone/issues), not to the original author.
 >
-> Changes from the original 1.0.3: ported to Minecraft 26.3, Fabric only (the NeoForge build was dropped),
+> Changes from the original 1.0.3: ported to Minecraft 26.4, Fabric only (the NeoForge build was dropped),
 > single Gradle module, no longer requires Fabric API. The commit history of the `port-26.x` branch explains each change.
 >
 > License: GPL-3.0, like the original ([LICENSE](LICENSE)).
